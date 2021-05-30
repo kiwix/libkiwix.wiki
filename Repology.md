@@ -1,0 +1,1 @@
+[![Packaging](https://repology.org/badge/vertical-allrepos/libkiwix.svg)](https://repology.org/project/libkiwix/versions)
