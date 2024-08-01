@@ -4,7 +4,7 @@ This implies that content provided by ZIM files should be refered with a (absolu
 
 These URLs should follow the following format in their absolute formatting:
 ```
-zim://ZIM_ID/CONTENT_PAT
+zim://ZIM_ID/CONTENT_PATH
 ```
 
 which would give for example:
